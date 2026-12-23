@@ -1,5 +1,9 @@
 // Proyecto de PRUEBA en JVM. En la app Android solo se copian los paquetes de src/main (ver android/).
-plugins { kotlin("jvm") version "2.1.21" }
+plugins {
+    kotlin("jvm") version "2.1.21"
+    application
+}
+application { mainClass.set("com.sentison.demo.DemoKt") }
 repositories { mavenCentral() }
 dependencies {
     implementation("com.couchbase.lite:couchbase-lite-java:4.1.3")
