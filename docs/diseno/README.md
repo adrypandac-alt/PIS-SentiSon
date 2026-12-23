@@ -1,9 +1,17 @@
-# Rediseño: SentiSon como asistente de uso diario
+# Diseño de SentiSon (claymorfismo)
 
-Archivo de Figma (6 pantallas y guía de estilo): https://www.figma.com/design/2022RPkvMlIOFcNSiFMtLi
+Propuesta de diseño para personas sordas: cada aviso **se ve** (color, ícono y palabra grande) y **se siente** (ritmo de vibración).
 
-El diseño original del equipo no se modificó. Los datos que se ven son de ejemplo.
+- `pantallas/`: 10 pantallas, hoja de logotipo y sistema visual.
+- `logo/`: logotipo en SVG. Principal: `sentison-icono.svg` (mano cuyos dedos son barras de sonido).
 
-| Inicio | Historial |
+Parte de la «Guía UX/UI SentiSon» del equipo (claymorfismo, un color por sonido).
+
+| Ritmo | Significado |
 |---|---|
-| ![Inicio](inicio.png) | ![Historial](historial.png) |
+| tres pulsos largos | Peligro |
+| corto y largo, dos veces | Importante |
+| dos toques cortos | Informativo |
+
+Pendiente de validar con personas sordas. La seña del logotipo alternativo es de la lengua de señas americana, no de la ecuatoriana.
+Los ritmos son valores de ejemplo; los reales están en `Vibracion.kt`. Timbre, alarma de humo y nombre aún no están entrenados.
