@@ -170,20 +170,11 @@ La propuesta usa la edición Community. La base queda protegida por el aislamien
 
 ## Rediseño en Figma
 
-La propuesta presenta SentiSon como un asistente de uso diario para personas adultas y adolescentes. Está en un archivo nuevo: [SentiSon, rediseño asistente](https://www.figma.com/design/2022RPkvMlIOFcNSiFMtLi). El diseño del equipo no se tocó.
+SentiSon se diseña para personas sordas: cada aviso se ve (color, ícono y palabra grande) y se siente (ritmo de vibración). Usa claymorfismo, a partir de la guía UX/UI del equipo. [Archivo de Figma](https://www.figma.com/design/2022RPkvMlIOFcNSiFMtLi) (las pantallas nuevas están a la derecha de la primera propuesta). Capturas y logotipo en [docs/diseno](diseno/README.md).
 
-| Pantalla | Qué resuelve |
-| --- | --- |
-| Inicio | Si está escuchando, en qué contexto y qué pasó hoy |
-| Alerta urgente | Se entiende de un vistazo: icono, palabra grande y patrón de vibración |
-| Historial | Avisos por día y prioridad |
-| Sonidos y vibración | Qué avisa cada contexto y con qué patrón |
-| Música | Ritmo visual, intensidad y salida |
-| Ajustes | Avisos, privacidad y borrado del historial |
+**Logotipo:** una mano cuyos dedos son barras de sonido.
 
-**Criterios:** un solo color de acción; rojo y ámbar solo para prioridad y siempre con texto; fondo neutro; sin mascotas, premios ni degradados; botones grandes. Nada depende del sonido.
-
-El diseño incluye tres ideas que la app aún no tiene y el equipo debe decidir: el botón «No era una sirena», el destello de linterna y el control de intensidad. Los nombres y horas que se ven son de ejemplo.
+Falta validar el diseño con personas sordas. Los ritmos de vibración, nombres y horas son de ejemplo. Timbre, alarma de humo y nombre aún no están entrenados.
 
 ## Fuentes
 
