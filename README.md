@@ -24,3 +24,7 @@ Código de ejemplo aparte. No modifica SentiSon, SentiSon_Room ni el proyecto de
 - Los tiempos de `DEFAULT_PATTERNS` son de ejemplo: copiar los de `Vibracion.kt`.
 - `RoomMigration` necesita que la app implemente `LegacySource` con sus DAO.
 - No se ha compilado ni probado en un teléfono Android.
+
+## Documentos
+- [Propuesta NoSQL](docs/propuesta.md)
+- [Rediseño](docs/diseno/README.md)
